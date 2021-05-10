@@ -1,4 +1,3 @@
-RW PARALLEL TEST SENEGAL2019
 
 A. General Procedural Steps
 
