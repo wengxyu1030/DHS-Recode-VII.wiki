@@ -1,3 +1,5 @@
+The relationship between files: https://dhsprogram.com/data/Dataset-Types.cfm
+
 Standard Recode Files:
 
 **Household Data - Household Recode (HR)**
