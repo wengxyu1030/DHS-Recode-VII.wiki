@@ -16,7 +16,7 @@ For each survey (country+year) assigned:
 6. Create a pull request, assign a reviewer (Aline) to review
 > Note this step should be done on the GitHub website, not in the GitHub desktop.
 > In the pull request, try to document the main changes you've made and/or anything particular that you would like to point out to support the review. This should be straightforward since in step 3, you are expected to document in details what changes you have made.
-> If this pull request is related to an open GitHub issue, mention it the pull request summary (by adding #{issue number})
+> If this pull request is related to an open GitHub issue, mention it the pull request summary (by adding #{issue number}).
 > If there's a conflict warning in your pull request, please use rebase function to align your commit to the latest master version. (see the [guidance on rebase](https://docs.github.com/en/get-started/using-git/about-git-rebase))
 8. Await for review comments, make changes if necessary
 > If changes are requested, you are expected to start from step 1 again.
