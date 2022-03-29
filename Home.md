@@ -25,3 +25,5 @@ Cross Validate with DHS indicators
 -	Github do files from DHS (for cross-validate) https://github.com/DHSProgram/DHS-Indicators-Stata
 -	The report and the coding information in the Tabulate plant is useful: https://dhsprogram.com/publications/publication-dhsm6-dhs-questionnaires-and-manuals.cfm
 
+MARCH 2022 - Resources on STATA Macro and Loop
+- https://jearl.faculty.arizona.edu/sites/jearl.faculty.arizona.edu/files/Intro%20to%20loops,%20Year%202.pdf
